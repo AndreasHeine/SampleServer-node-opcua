@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     container:
       # yamllint disable-line
-      image: ghcr.io/super-linter/super-linter:slim-latest@sha256:73906cb5874c9366479ffe7ebc500b6599446ea697dc093c14ba6bf1e7d1cb85
+      image: ghcr.io/super-linter/super-linter:slim-latest@sha256:70248554d6a4f7a0009f61dd11de64d54872aeb0241273b3edb1cb9ae4858e29
     env:
       RUN_LOCAL: true
       VALIDATE_ALL_CODEBASE: false
